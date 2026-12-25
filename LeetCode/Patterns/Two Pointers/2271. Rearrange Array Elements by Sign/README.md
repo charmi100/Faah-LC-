@@ -8,8 +8,8 @@
 Array, Two Pointers, Simulation
 
 ### 🚀 Performance
-- **Runtime:** 12 ms
-- **Memory:** 145.2 MB
+- **Runtime:** N/A
+- **Memory:** N/A
 
 ---
 
